@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yesmarriage-imperial.yesapps.net/sitemap.xml
